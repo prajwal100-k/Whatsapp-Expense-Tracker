@@ -1,4 +1,4 @@
-WhatsApp Expense Tracker Bot
+git commit -m "Removed nested repository reference"WhatsApp Expense Tracker Bot
 
 Objective
 Create a WhatsApp bot that allows users to track their expenses using natural language input. The bot should be able to understand and process expense entries and queries in natural language, categorize expenses automatically, and provide insightful responses to user queries.
