@@ -11,7 +11,7 @@ import os
 app = Flask(__name__)
 
 # OpenAI API key setup
-openai.api_key = os.getenv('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')
+openai.api_key = os.getenv('YPUR OPEN AI API KEY HERE')  # Set your OpenAI API key as an environment variable
 
 # Initialize the model and tokenizer (optional)
 model_name = "distilgpt2"
@@ -182,8 +182,8 @@ def generate_intent_response(user_input):
 
 # Function to send a message via WhatsApp using Twilio
 def send_whatsapp_message(to, message):
-    account_sid = os.getenv('ACbb1cb409056bd21b8ac4a91b6a0cb6a2')
-    auth_token = os.getenv('17357ab33029f362ab9c73304827cc66')
+    account_sid = os.getenv('TWOLIO ACCOUNT SID HERE')  # Set your Twilio Account SID as an environment variable
+    auth_token = os.getenv('1Auth token here')  # Set your Twilio Auth Token as an environment variable
     client = Client(account_sid, auth_token)
 
     message = client.messages.create(
